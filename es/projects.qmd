@@ -12,6 +12,8 @@ El laboratorio dirige y participa en proyectos de investigación e infraestructu
 
 La salinidad contribuye a determinar la distribución y el desempeño fisiológico de los organismos acuáticos; sin embargo, la plasticidad del crecimiento de las diatomeas a lo largo de gradientes salinos sigue siendo poco conocida. Este proyecto utilizará datos experimentales existentes de especies dulceacuícolas, marinas y eurihalinas de Thalassiosirales para caracterizar y comparar sus normas de reacción de crecimiento. Mediante enfoques cuantitativos y evolutivos, se evaluarán patrones de plasticidad fisiológica, límites de tolerancia y posibles trayectorias evolutivas asociadas con la adaptación a ambientes acuáticos cambiantes.
 
+![](img/projects/rxn-norms.png){.project-image fig-alt="Normas de reacción de crecimiento de tres especies de Thalassiosirales a lo largo de un gradiente de salinidad" width="90%"}
+
 ---
 
 ## Gradientes térmicos y recambio de comunidades de diatomeas a lo largo de ríos de montaña en Costa Rica
@@ -21,6 +23,8 @@ La salinidad contribuye a determinar la distribución y el desempeño fisiológi
 
 Las montañas tropicales presentan gradientes ambientales marcados en distancias geográficas cortas, por lo que constituyen laboratorios naturales para estudiar la biodiversidad. Este proyecto evaluará cómo la temperatura influye en el recambio de comunidades de diatomeas a lo largo de tres transectos altitudinales en ríos de montaña de Costa Rica. La combinación de muestreos estacionales, registros continuos de temperatura, mediciones ambientales y metabarcoding de ADN permitirá identificar los factores que estructuran las comunidades microbianas y anticipar su respuesta al calentamiento climático.
 
+![](img/projects/sampling.jpeg){.project-image .project-image-portrait fig-alt="Investigadores muestreando vegetación y sustrato acuáticos en un hábitat de montaña" width="55%"}
+
 ---
 
 ## Desarrollo de infraestructura de laboratorio, capacitación y datos para una colección de diatomeas en la Universidad de Costa Rica
@@ -29,3 +33,26 @@ Las montañas tropicales presentan gradientes ambientales marcados en distancias
 **Periodo:** enero de 2027-diciembre de 2029
 
 Este proyecto establecerá una colección de diatomeas en la Universidad de Costa Rica mediante flujos estandarizados para procesar muestras y preparar láminas, recursos de capacitación reutilizables y una base de datos estructurada que vincule especímenes, metadatos e imágenes. La colección mejorará la consistencia y accesibilidad de la investigación sobre diatomeas en el país, al tiempo que creará una infraestructura duradera para futuros trabajos en ecología acuática tropical, biomonitoreo, evaluación ambiental y la consolidación de un sistema nacional de referencia de diatomeas.
+
+![](img/projects/turbera-diatoms.png){.project-image fig-alt="Imágenes de microscopía de diatomeas de hábitats de turbera" width="90%"}
+
+---
+
+## Evaluación de la contaminación ambiental en los lagos Arenal y Santillal y su posible impacto en el riesgo de proliferación de cianobacterias productoras de cianotoxinas
+
+**Proyecto UCR:** C4105<br>
+**Participación:** Proyecto en colaboración
+
+Este proyecto colaborativo evalúa la contaminación ambiental en los lagos Arenal y Santillal, Guanacaste, y su posible relación con la proliferación de cianobacterias que producen toxinas nocivas para la salud humana, en concordancia con el Objetivo de Desarrollo Sostenible 6. El lago Arenal, el mayor cuerpo de agua continental de Costa Rica, es importante para la generación eléctrica, el riego y la recreación, pero también recibe aguas de tributarios con usos del suelo y condiciones ambientales contrastantes. La integración de observaciones de campo, análisis de laboratorio y monitoreo satelital permitirá comprender mejor la calidad del agua, su variabilidad estacional y los posibles riesgos asociados con las cianobacterias.
+
+### Componente de Campo y Laboratorio
+
+El muestreo de campo y los análisis de laboratorio caracterizarán las condiciones físicas, químicas y biológicas de los lagos, incluyendo los aportes de nutrientes, la calidad del agua, las comunidades de fitoplancton y los indicadores de contaminación por cianobacterias y riesgo de cianotoxinas. Estas observaciones aportarán las mediciones de referencia necesarias para interpretar los cambios ambientales y evaluar sus posibles impactos en el uso del agua y la salud humana.
+
+![](img/projects/arenal-phyto.png){.project-image fig-alt="Imágenes de microscopía de fitoplancton del lago Arenal" width="75%"}
+
+### Componente de Teledetección
+
+Las observaciones satelitales permitirán evaluar la utilidad de imágenes Sentinel-2 para monitorear la calidad del agua de los lagos. El procesamiento de las imágenes, incluida la corrección atmosférica y la eliminación de nubes y sombras, respaldará estimaciones de clorofila-a, turbidez, transparencia del agua y estado trófico en el espacio y el tiempo. Este componente también identificará los patrones espaciales y estacionales que pueden rastrearse de manera confiable y la necesidad de calibración y validación continuas con mediciones de campo.
+
+![](img/projects/best-scenes-maps-publication-2019.png){.project-image fig-alt="Mapas Sentinel-2 de clorofila-a, turbidez y profundidad de Secchi en el lago Arenal" width="100%"}

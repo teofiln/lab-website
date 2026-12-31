@@ -12,6 +12,8 @@ The lab leads and participates in research and infrastructure projects focused o
 
 Salinity helps determine the distribution and physiological performance of aquatic organisms, yet the plasticity of diatom growth across salinity gradients remains poorly understood. This project uses existing experimental data from freshwater, marine, and euryhaline Thalassiosirales to characterize and compare growth reaction norms. By integrating quantitative and evolutionary approaches, the project will evaluate patterns of physiological plasticity, tolerance limits, and possible evolutionary trajectories associated with adaptation to changing aquatic environments.
 
+![](img/projects/rxn-norms.png){.project-image fig-alt="Growth reaction norms for three Thalassiosirales species across a salinity gradient" width="90%"}
+
 ---
 
 ## Thermal Gradients and Diatom Community Turnover Along Mountain Streams in Costa Rica
@@ -21,6 +23,8 @@ Salinity helps determine the distribution and physiological performance of aquat
 
 Tropical mountains contain pronounced environmental gradients over short geographic distances, making them natural laboratories for studying biodiversity. This project will test how temperature shapes diatom community turnover along three elevational transects in Costa Rican mountain streams. Seasonal sampling, continuous temperature records, environmental measurements, and DNA metabarcoding will be combined to identify the factors that structure stream microbial communities and to anticipate their responses to climate warming.
 
+![](img/projects/sampling.jpeg){.project-image .project-image-portrait fig-alt="Researchers sampling aquatic vegetation and substrate in a mountain habitat" width="55%"}
+
 ---
 
 ## Development of Laboratory, Training, and Data Infrastructure for a Diatom Collection at the University of Costa Rica
@@ -29,3 +33,26 @@ Tropical mountains contain pronounced environmental gradients over short geograp
 **Period:** January 2027-December 2029
 
 This project will establish a diatom collection at the University of Costa Rica through standardized sample-processing and slide-preparation workflows, reusable training resources, and a structured database linking specimens with metadata and images. The collection will improve the consistency and accessibility of Costa Rican diatom research while creating durable infrastructure for future work in tropical aquatic ecology, biomonitoring, environmental assessment, and a national diatom reference system.
+
+![](img/projects/turbera-diatoms.png){.project-image fig-alt="Microscope images of diatoms collected from peat-bog habitats" width="90%"}
+
+---
+
+## Assessment of Environmental Contamination in Lakes Arenal and Santillal and Its Potential Impact on the Risk of Cyanotoxin-Producing Cyanobacterial Blooms
+
+**UCR project:** C4105<br>
+**Role:** Collaborating project
+
+This collaborative project evaluates environmental contamination in Lakes Arenal and Santillal, Guanacaste, and its potential relationship with the proliferation of cyanobacteria that produce toxins harmful to human health, in support of Sustainable Development Goal 6. Lake Arenal, the largest inland water body in Costa Rica, is important for power generation, irrigation, and recreation, but also receives water from tributaries with contrasting land uses and environmental conditions. Integrating field observations, laboratory analyses, and satellite-based monitoring will improve understanding of water quality, seasonal variability, and potential cyanobacterial risks.
+
+### Field and Laboratory Component
+
+Field sampling and laboratory analyses will characterize the physical, chemical, and biological conditions of the lakes, including nutrient inputs, water quality, phytoplankton communities, and indicators of cyanobacterial contamination and cyanotoxin risk. These observations provide the ground measurements needed to interpret environmental change and assess potential impacts on water use and human health.
+
+![](img/projects/arenal-phyto.png){.project-image fig-alt="Microscope images of phytoplankton from Lake Arenal" width="75%"}
+
+### Remote-Sensing Component
+
+Satellite observations will evaluate the utility of Sentinel-2 imagery for monitoring lake water quality. Processed imagery, corrected for atmospheric effects and masked for clouds and shadows, will support estimates of chlorophyll-a, turbidity, water transparency, and trophic state across space and time. This component will also identify the spatial and seasonal patterns that can be reliably tracked and the need for continued calibration and validation with field measurements.
+
+![](img/projects/best-scenes-maps-publication-2019.png){.project-image fig-alt="Sentinel-2 maps of chlorophyll-a, turbidity, and Secchi depth in Lake Arenal" width="100%"}

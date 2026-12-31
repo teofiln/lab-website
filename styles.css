@@ -38,6 +38,17 @@ h6 {
   object-position: 58% center;
 }
 
+.project-image {
+  display: block;
+  height: auto;
+  margin: 1.25rem auto 2rem;
+  border-radius: 0.5rem;
+}
+
+.project-image-portrait {
+  max-width: 520px;
+}
+
 /* Ensure mobile responsiveness for columns */
 @media (max-width: 767.98px) {
   .row > [class*="col-"] {
