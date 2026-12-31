@@ -19,6 +19,25 @@ h6 {
   font-family: "Lato", "Segoe UI", Arial, sans-serif;
 }
 
+.member-profile {
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.member-photo {
+  display: block;
+  width: 100%;
+  max-width: 280px;
+  aspect-ratio: 4 / 5;
+  margin: 0 auto;
+  border-radius: 0.5rem;
+  object-fit: cover;
+}
+
+.principal-photo {
+  object-position: 58% center;
+}
+
 /* Ensure mobile responsiveness for columns */
 @media (max-width: 767.98px) {
   .row > [class*="col-"] {

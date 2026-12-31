@@ -5,6 +5,11 @@ format: html
 
 ## Investigador Principal
 
+::: {.grid .member-profile}
+::: {.g-col-12 .g-col-md-4}
+![](img/people/teo-arenal-mas-bg.jpeg){.member-photo .principal-photo fig-alt="Dr. Teofil Nakov"}
+:::
+::: {.g-col-12 .g-col-md-8}
 ### Dr. Teofil Nakov
 **Biólogo Evolutivo Acuático**
 
@@ -23,10 +28,34 @@ format: html
 **Experiencia Profesional:**  
 - 2020-2025: Consultor Independiente, Ciencia de Datos, Bioinformática, Desarrollo de Software  
 - 2014-2020: Investigador Postdoctoral, Laboratorio Alverson, Universidad de Arkansas, Fayetteville  
+:::
+:::
 
 ---
 
 ## Miembros del Laboratorio
 
 ¡Ponte en contacto por correo electrónico si estás interesado en trabajar en mi laboratorio!
+
+::: {.grid .member-profile}
+::: {.g-col-12 .g-col-md-4}
+![](img/people/eliana-cropped.jpeg){.member-photo fig-alt="Eliana Villegas-Campos"}
+:::
+::: {.g-col-12 .g-col-md-8}
+### Eliana Villegas-Campos
+
+Es estudiante de Licenciatura en Biología Molecular y Biotecnología en la Universidad de Costa Rica. Ha trabajado como asistente en el Centro de Investigación Jardín Botánico Lankester y en el Laboratorio de Limnología. En este se ha encargado del procesamiento, cuantificación y organización de muestras de diatomeas provenientes de las turberas de la Cordillera de Talamanca. Este proyecto se ha convertido en uno de sus principales intereses, al lado de la ecología y las plantas con flores.
+:::
+:::
+
+::: {.grid .member-profile}
+::: {.g-col-12 .g-col-md-4}
+![](img/people/valeira.jpeg){.member-photo fig-alt="Valeria Oreamuno-Matamoros"}
+:::
+::: {.g-col-12 .g-col-md-8}
+### Valeria Oreamuno-Matamoros
+
+Estudiante de Licenciatura en Biología Molecular y Biotecnología en la Escuela de Biología de la Universidad de Costa Rica. Actualmente se desempeña como asistente de investigación en el Laboratorio de Limnología y en el Laboratorio de Biotecnología en Microalgas y Cianobacterias (LABIOMIC), donde participa en el procesamiento y cuantificación de muestras de diatomeas, así como en el análisis genético de microalgas. Es coautora de una publicación científica sobre contaminación por microplásticos en peces de agua dulce. Sus líneas de interés abarcan la toxicología de ambientes acuáticos y el desarrollo de soluciones biotecnológicas a partir de microalgas.
+:::
+:::
 

@@ -5,8 +5,8 @@
 
 echo "Copying images to source folders..."
 mkdir -p en/img es/img
-cp img/* en/img/ 2>/dev/null || true
-cp img/* es/img/ 2>/dev/null || true
+cp -R img/. en/img/
+cp -R img/. es/img/
 
 echo "Building English version..."
 cd en && quarto render

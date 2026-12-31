@@ -5,6 +5,11 @@ format: html
 
 ## Principal Investigator
 
+::: {.grid .member-profile}
+::: {.g-col-12 .g-col-md-4}
+![](img/people/teo-arenal-mas-bg.jpeg){.member-photo .principal-photo fig-alt="Dr. Teofil Nakov"}
+:::
+::: {.g-col-12 .g-col-md-8}
 ### Dr. Teofil Nakov
 **Aquatic Evolutionary Biologist**
 
@@ -23,12 +28,36 @@ format: html
 **Professional Experience:**  
 - 2020-2025: Independent Consultant, Data Science, Bioinformatics, Software Development  
 - 2014-2020: Postdoctoral Researcher, Alverson Lab, University of Arkansas, Fayetteville  
+:::
+:::
 
 ---
 
 ## Lab Members
 
 Get in touch through email if you are interested to work in my lab!
+
+::: {.grid .member-profile}
+::: {.g-col-12 .g-col-md-4}
+![](img/people/eliana-cropped.jpeg){.member-photo fig-alt="Eliana Villegas-Campos"}
+:::
+::: {.g-col-12 .g-col-md-8}
+### Eliana Villegas-Campos
+
+Molecular and Biotechnology student at the University of Costa Rica. At the Limnology Lab, she has worked as a research assistant, processing, quantifying, and organizing diatom samples from peat bogs in the Talamanca Mountain Range. This project has become one of her primary interests, along with ecology and flowering plants, which she has also studied while working at the Lankester Botanical Garden Research Center.
+:::
+:::
+
+::: {.grid .member-profile}
+::: {.g-col-12 .g-col-md-4}
+![](img/people/valeira.jpeg){.member-photo fig-alt="Valeria Oreamuno-Matamoros"}
+:::
+::: {.g-col-12 .g-col-md-8}
+### Valeria Oreamuno-Matamoros
+
+Molecular Biology and Biotechnology student at the Universidad de Costa Rica (UCR), currently serving as a research assistant at the Limnology Laboratory and the Laboratory of Microalgae and Cyanobacteria Biotechnology (LABIOMIC). Her work focuses on the processing and quantification of diatom samples, as well as the genetic analysis of microalgae. She is the co-author of a scientific publication on microplastic pollution in freshwater fish. Her research interests include aquatic toxicology and the development of microalgae-based biotechnological solutions.
+:::
+:::
 
 <!-- ## Alumni
 
