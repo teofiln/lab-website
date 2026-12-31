@@ -48,6 +48,17 @@ Graduate of the Biology Graduate Program at the University of Costa Rica (UCR), 
 
 ::: {.grid .member-profile}
 ::: {.g-col-12 .g-col-md-4}
+![](img/people/aldair.jpeg){.member-photo fig-alt="Aldair Bejarano Tortós"}
+:::
+::: {.g-col-12 .g-col-md-8}
+### Aldair Bejarano Tortós
+
+His interests include aquatic entomology, freshwater biomonitoring, aquatic ecology, and statistics. In the lab, he will pursue his master's research on the project “Thermal Gradients and Diatom Community Turnover Along Mountain Streams in Costa Rica.” He is also qualified by the College of Biologists of Costa Rica to identify macroinvertebrates and assess the biological quality of surface waters professionally.
+:::
+:::
+
+::: {.grid .member-profile}
+::: {.g-col-12 .g-col-md-4}
 ![](img/people/eliana-cropped.jpeg){.member-photo fig-alt="Eliana Villegas-Campos"}
 :::
 ::: {.g-col-12 .g-col-md-8}

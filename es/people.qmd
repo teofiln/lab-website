@@ -48,6 +48,17 @@ Es estudiante egresada del Programa de Posgrado en Biología de la Universidad d
 
 ::: {.grid .member-profile}
 ::: {.g-col-12 .g-col-md-4}
+![](img/people/aldair.jpeg){.member-photo fig-alt="Aldair Bejarano Tortós"}
+:::
+::: {.g-col-12 .g-col-md-8}
+### Aldair Bejarano Tortós
+
+Sus intereses son la entomología acuática, el biomonitoreo de cuerpos de agua dulce, la ecología acuática y la estadística. En el laboratorio realizará su trabajo de maestría en el proyecto «Gradientes térmicos y recambio de comunidades de diatomeas a lo largo de quebradas de montaña en Costa Rica» (“Thermal Gradients and Diatom Community Turnover Along Mountain Streams in Costa Rica”). También cuenta con la idoneidad del Colegio de Biólogos para ejercer profesionalmente como persona competente en la identificación de macroinvertebrados y la valoración de la calidad biológica de cuerpos de agua superficiales.
+:::
+:::
+
+::: {.grid .member-profile}
+::: {.g-col-12 .g-col-md-4}
 ![](img/people/eliana-cropped.jpeg){.member-photo fig-alt="Eliana Villegas-Campos"}
 :::
 ::: {.g-col-12 .g-col-md-8}
