@@ -7,7 +7,7 @@ website:
   favicon: img/logo/lab-logo/C-volcano-histogram.svg
   navbar:
     background: primary
-    logo: img/logo/lab-logo/C-volcano-histogram-white.svg
+    logo: img/logo/lab-logo/C-volcano-histogram-white.png
     logo-alt: "Aquatic Biodiversity & Evolution Lab logo"
     left:
       - text: "Home"
