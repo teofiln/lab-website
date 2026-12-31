@@ -37,6 +37,17 @@ format: html
 
 ::: {.grid .member-profile}
 ::: {.g-col-12 .g-col-md-4}
+![](img/people/Natalia.jpeg){.member-photo fig-alt="Natalia Jiménez-Conejo"}
+:::
+::: {.g-col-12 .g-col-md-8}
+### Natalia Jiménez-Conejo
+
+Graduate of the Biology Graduate Program at the University of Costa Rica (UCR), with a bachelor's degree in Biology and a bachelor's degree in Chemical Laboratory Science from the same university. She works as an interim lecturer in the School of Biology and the Special Teaching Program, and as an associate researcher and research support technician at the Microalgae and Cyanobacteria Biotechnology Laboratory (LABIOMIC). She also collaborates with the Limnology Laboratory at CIMAR. Her interests include microalgal biotechnology, the isolation and taxonomic and molecular identification of microalgae and cyanobacteria, secondary metabolites, cyanotoxins, and marine toxins. She holds the international UNESCO-IAEA proficiency certification in the identification of harmful marine microalgae.
+:::
+:::
+
+::: {.grid .member-profile}
+::: {.g-col-12 .g-col-md-4}
 ![](img/people/eliana-cropped.jpeg){.member-photo fig-alt="Eliana Villegas-Campos"}
 :::
 ::: {.g-col-12 .g-col-md-8}
