@@ -63,7 +63,7 @@ cd es && quarto preview
 - **Research Areas**: Aquatic biodiversity, diatom evolution & diversification, limnology
 - **Publications**: Complete publication list organized by year
 - **People**: Lab personnel information
-- **News**: Lab updates and announcements
+- **Projects**: Current research and infrastructure projects
 
 ## 🚀 Deployment
 

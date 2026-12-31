@@ -1,0 +1,31 @@
+---
+title: "Projects"
+format: html
+---
+
+The lab leads and participates in research and infrastructure projects focused on aquatic biodiversity, diatom ecology and evolution, and the long-term study of tropical freshwater systems.
+
+## Phenotypic plasticity and growth reaction norms to salinity in diatoms of the order Thalassiosirales
+
+**UCR project:** Pry01-19-2027  
+**Period:** March 2026-March 2028
+
+Salinity helps determine the distribution and physiological performance of aquatic organisms, yet the plasticity of diatom growth across salinity gradients remains poorly understood. This project uses existing experimental data from freshwater, marine, and euryhaline Thalassiosirales to characterize and compare growth reaction norms. By integrating quantitative and evolutionary approaches, the project will evaluate patterns of physiological plasticity, tolerance limits, and possible evolutionary trajectories associated with adaptation to changing aquatic environments.
+
+---
+
+## Thermal Gradients and Diatom Community Turnover Along Mountain Streams in Costa Rica
+
+**UCR project:** Pry01-309-2027  
+**Period:** January 2027-December 2029
+
+Tropical mountains contain pronounced environmental gradients over short geographic distances, making them natural laboratories for studying biodiversity. This project will test how temperature shapes diatom community turnover along three elevational transects in Costa Rican mountain streams. Seasonal sampling, continuous temperature records, environmental measurements, and DNA metabarcoding will be combined to identify the factors that structure stream microbial communities and to anticipate their responses to climate warming.
+
+---
+
+## Development of Laboratory, Training, and Data Infrastructure for a Diatom Collection at the University of Costa Rica
+
+**UCR project:** Pry01-429-2027  
+**Period:** January 2027-December 2029
+
+This project will establish a diatom collection at the University of Costa Rica through standardized sample-processing and slide-preparation workflows, reusable training resources, and a structured database linking specimens with metadata and images. The collection will improve the consistency and accessibility of Costa Rican diatom research while creating durable infrastructure for future work in tropical aquatic ecology, biomonitoring, environmental assessment, and a national diatom reference system.

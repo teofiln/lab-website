@@ -11,10 +11,10 @@ website:
         href: index.qmd
       - text: "Equipo" 
         href: people.qmd
+      - text: "Proyectos"
+        href: projects.qmd
       - text: "Publicaciones"
         href: publications.qmd
-      - text: "Noticias"
-        href: news.qmd
     tools:
       - icon: translate
         menu:

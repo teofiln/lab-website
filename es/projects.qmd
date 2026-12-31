@@ -1,0 +1,31 @@
+---
+title: "Proyectos"
+format: html
+---
+
+El laboratorio dirige y participa en proyectos de investigación e infraestructura enfocados en la biodiversidad acuática, la ecología y evolución de las diatomeas, y el estudio a largo plazo de los sistemas de agua dulce tropicales.
+
+## Plasticidad fenotípica y normas de reacción de crecimiento frente a la salinidad en diatomeas del orden Thalassiosirales
+
+**Proyecto UCR:** Pry01-19-2027  
+**Periodo:** marzo de 2026-marzo de 2028
+
+La salinidad contribuye a determinar la distribución y el desempeño fisiológico de los organismos acuáticos; sin embargo, la plasticidad del crecimiento de las diatomeas a lo largo de gradientes salinos sigue siendo poco conocida. Este proyecto utilizará datos experimentales existentes de especies dulceacuícolas, marinas y eurihalinas de Thalassiosirales para caracterizar y comparar sus normas de reacción de crecimiento. Mediante enfoques cuantitativos y evolutivos, se evaluarán patrones de plasticidad fisiológica, límites de tolerancia y posibles trayectorias evolutivas asociadas con la adaptación a ambientes acuáticos cambiantes.
+
+---
+
+## Gradientes térmicos y recambio de comunidades de diatomeas a lo largo de ríos de montaña en Costa Rica
+
+**Proyecto UCR:** Pry01-309-2027  
+**Periodo:** enero de 2027-diciembre de 2029
+
+Las montañas tropicales presentan gradientes ambientales marcados en distancias geográficas cortas, por lo que constituyen laboratorios naturales para estudiar la biodiversidad. Este proyecto evaluará cómo la temperatura influye en el recambio de comunidades de diatomeas a lo largo de tres transectos altitudinales en ríos de montaña de Costa Rica. La combinación de muestreos estacionales, registros continuos de temperatura, mediciones ambientales y metabarcoding de ADN permitirá identificar los factores que estructuran las comunidades microbianas y anticipar su respuesta al calentamiento climático.
+
+---
+
+## Desarrollo de infraestructura de laboratorio, capacitación y datos para una colección de diatomeas en la Universidad de Costa Rica
+
+**Proyecto UCR:** Pry01-429-2027  
+**Periodo:** enero de 2027-diciembre de 2029
+
+Este proyecto establecerá una colección de diatomeas en la Universidad de Costa Rica mediante flujos estandarizados para procesar muestras y preparar láminas, recursos de capacitación reutilizables y una base de datos estructurada que vincule especímenes, metadatos e imágenes. La colección mejorará la consistencia y accesibilidad de la investigación sobre diatomeas en el país, al tiempo que creará una infraestructura duradera para futuros trabajos en ecología acuática tropical, biomonitoreo, evaluación ambiental y la consolidación de un sistema nacional de referencia de diatomeas.
