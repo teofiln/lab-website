@@ -35,8 +35,6 @@ format: html
 
 ## Lab Members
 
-Get in touch through email if you are interested to work in my lab!
-
 ::: {.grid .member-profile}
 ::: {.g-col-12 .g-col-md-4}
 ![](img/people/eliana-cropped.jpeg){.member-photo fig-alt="Eliana Villegas-Campos"}
@@ -58,6 +56,10 @@ Molecular and Biotechnology student at the University of Costa Rica. At the Limn
 Molecular Biology and Biotechnology student at the Universidad de Costa Rica (UCR), currently serving as a research assistant at the Limnology Laboratory and the Laboratory of Microalgae and Cyanobacteria Biotechnology (LABIOMIC). Her work focuses on the processing and quantification of diatom samples, as well as the genetic analysis of microalgae. She is the co-author of a scientific publication on microplastic pollution in freshwater fish. Her research interests include aquatic toxicology and the development of microalgae-based biotechnological solutions.
 :::
 :::
+
+## Get in Touch
+
+Get in touch through email if you are interested in working in my lab!
 
 <!-- ## Alumni
 
