@@ -4,8 +4,11 @@ project:
 
 website:
   title: "Aquatic Biodiversity & Evolution"
+  favicon: img/logo/lab-logo/C-volcano-histogram.svg
   navbar:
     background: primary
+    logo: img/logo/lab-logo/C-volcano-histogram-white.svg
+    logo-alt: "Aquatic Biodiversity & Evolution Lab logo"
     left:
       - text: "Home"
         href: index.qmd

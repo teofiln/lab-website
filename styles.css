@@ -19,6 +19,12 @@ h6 {
   font-family: "Lato", "Segoe UI", Arial, sans-serif;
 }
 
+.navbar-logo {
+  max-height: 42px;
+  width: auto;
+  margin-right: 0.5rem;
+}
+
 .member-profile {
   align-items: center;
   margin-bottom: 2rem;
